@@ -30,3 +30,4 @@ const Student={
   document.write(JSON.stringify(Student));
 Student["age"]=Student["age"]+5
 document.write(Student["age"]);
+alert("hello");
