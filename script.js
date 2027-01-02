@@ -31,3 +31,4 @@ const Student={
 Student["age"]=Student["age"]+5
 document.write(Student["age"]);
 alert("hello");
+alert("good morning");
